@@ -1,0 +1,5 @@
+# Dossiers locaux hors du dépôt CV (mon-cv)
+Photos/
+portfolio/
+.DS_Store
+Thumbs.db

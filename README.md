@@ -1,31 +1,39 @@
-# CV & Portfolio Professionnel - El Hadji Malick SY
+# CV & Portfolio Professionnel — El Hadji Malick SY
 
-Bienvenue sur le dépôt regroupant mon **Curriculum Vitae** et mon **Portfolio professionnel**, préparés dans le cadre de mes candidatures **Campus France** et de mes projets en ingénierie logicielle.
+Bienvenue sur l'espace regroupant mon **Curriculum Vitae** et mon **Portfolio professionnel**, conçus autour de mon parcours en **Génie Logiciel Full Stack**, en **Cybersécurité** et en **Intelligence Artificielle**.
 
 ## 👤 À propos de moi
 - **Nom :** El Hadji Malick SY
 - **Formation :** Étudiant en Licence 3 Informatique (Option Génie Logiciel) à l'Université Iba Der Thiam de Thiès (UIDT)
-- **Centres d'intérêt :** Développement logiciel Full Stack, Intelligence Artificielle, Cybersécurité (Junior SOC Analyst)
+- **Domaines clés :** Développement Logiciel Full Stack, Cybersécurité (Analyse SOC, DevSecOps) & Intelligence Artificielle
+- **Certifications obtenues :**
+  - **Analyste Junior en Cybersécurité** — Programme FORCE-N (UN-CHK & Mastercard Foundation, Nov. 2026)
+  - **Introduction to Cybersecurity** — Cisco Networking Academy (Nov. 2026)
+  - **Claude 101** — Anthropic
+- **Engagement associatif :** Président de la Commission Sociale — Club Informatique de l'UIDT
 
 ## 🛠️ Technologies & Compétences
-- **Frontend :** React 19, Angular, JavaScript (ES6+), TypeScript, HTML5, CSS3, Bootstrap 5, Vite 6, PWA Offline-First
-- **Backend & Sécurité :** Java 17, Spring Boot, Spring Security (JWT), Python, Django REST Framework (DRF), WebSocket, Analyse SOC Junior
+- **Backend & Génie Logiciel :** Java, Spring Boot, Spring Security, JPA / Hibernate, Python, Django REST Framework (DRF), Langage C, WebSocket
+- **Frontend & Web Moderne :** React 19, Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, Bootstrap 5, Vite 6, PWA Offline-First
+- **Cybersécurité & Réseaux :** Analyse SOC Junior (SIEM, incidents), Réseaux (TCP/IP, DNS, TLS/HTTPS), Cryptographie (BCrypt, HMAC-SHA256, JWT), OWASP Top 10, RBAC, Linux
 - **IA & Temps Réel :** LiveKit WebRTC, Google Gemini API, Groq (Llama 3.3 / Whisper), Anthropic Claude, Algorithme FSRS v4
-- **Bases de données & Données :** PostgreSQL, MySQL, Firebase Firestore, WatermelonDB / IndexedDB, Flyway, SQL, XML / XSLT
-- **Outils & Bureautique :** Git / GitHub, Maven, Swagger / OpenAPI, Suite Microsoft Office, Google Workspace
+- **Bases de données & Outils :** PostgreSQL, MySQL, Firebase Firestore, WatermelonDB, Flyway, Git / GitHub / GitLab, Swagger
 
-## 📂 Structure du projet
+## 📂 Architecture des dossiers
 ```text
 .
-├── projet-cv/                # Mon CV en ligne (version synthétique & imprimable PDF)
-│   ├── index.html            # Page du CV
-│   ├── css/style.css         # Styles du CV & règles @media print
-│   ├── JS/cv.js              # Support d'impression directe (?print=1)
-│   └── images/unnamed.jpg    # Photo de profil
-├── portfolio/                # Mon Portfolio complet (8 sections)
-│   ├── index.html            # Page principale du portfolio
-│   ├── css/portfolio.css     # Design system Lavande / Indigo & Glassmorphism
-│   ├── js/portfolio.js       # Navigation ScrollSpy, menu mobile & formulaire de contact
-│   └── images/unnamed.jpg    # Photo de profil
-└── index.html                # Accès direct au CV à la racine
+├── index.html                  # CV Exécutif A4 (impression PDF vectorielle & export PNG/JPEG HD)
+├── css/
+│   └── style.css               # Styles du CV & calibrage @media print 1-page A4
+├── JS/
+│   └── cv.js                   # Export HD hors-écran (3x) & impression directe (?print=1)
+├── images/                     # Photo de profil, QR Code vectoriel & favicon
+├── certificats/                # Archive des attestations officielles PDF (FORCE-N, Cisco, Anthropic)
+└── portfolio/                  # Dépôt du Portfolio complet (8 sections)
+    ├── index.html              # Page principale du Portfolio
+    ├── css/portfolio.css       # Design system Lavande / Indigo & Glassmorphism
+    ├── js/portfolio.js         # Navigation ScrollSpy, menu mobile & formulaire de contact
+    ├── images/                 # Ressources visuelles du Portfolio
+    ├── certificats/            # Attestations PDF accessibles depuis le Portfolio
+    └── projet-cv/              # Version synchronisée du CV embarquée dans le Portfolio
 ```

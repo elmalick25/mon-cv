@@ -117,16 +117,6 @@ h4,
   transform: translateY(-1px);
 }
 
-.toolbar-badge {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--purple-700);
-  background: var(--purple-100);
-  padding: 6px 14px;
-  border-radius: 50px;
-  border: 1px solid var(--purple-200);
-}
-
 /* Menu déroulant de téléchargement (PNG HD / JPEG / PDF) */
 .cv-toolbar {
   position: relative;
@@ -289,7 +279,8 @@ h4,
   padding: 30px 32px !important;
 }
 
-.cv-export-stage .skills-matrix {
+.cv-export-stage .skills-matrix,
+.cv-export-stage .leadership-bullets {
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
 }
 
@@ -297,10 +288,6 @@ h4,
   flex-direction: row !important;
 }
 
-.cv-export-stage #section1,
-.cv-export-stage #section3,
-.cv-export-stage #section5,
-.cv-export-stage #section6,
 .cv-export-stage .cv-section-title {
   background: #ede9fe !important;
 }
@@ -577,6 +564,21 @@ main.cv-sheet {
   min-width: 0;
 }
 
+.qr-portfolio-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  align-self: flex-start;
+  font-size: 0.67rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--purple-700);
+  background: var(--purple-100);
+  padding: 2px 7px;
+  border-radius: 50px;
+}
+
 .qr-portfolio-title {
   font-size: 0.84rem;
   font-weight: 700;
@@ -585,9 +587,22 @@ main.cv-sheet {
 }
 
 .qr-portfolio-hint {
-  font-size: 0.74rem;
+  font-size: 0.73rem;
   color: var(--text-muted);
   line-height: 1.35;
+}
+
+.qr-portfolio-url {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--purple-600);
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.qr-portfolio-url:hover {
+  color: var(--purple-800);
+  text-decoration: underline;
 }
 
 .sidebar-github-btn {
@@ -649,10 +664,6 @@ main.cv-sheet {
 }
 
 /* Bandeaux de titres de section (style Portfolio) */
-#section1,
-#section3,
-#section5,
-#section6,
 .cv-section-title {
   display: flex;
   align-items: center;
@@ -670,14 +681,11 @@ main.cv-sheet {
   margin-bottom: 12px !important;
 }
 
-#ParcoursAcad #section1 {
+#ParcoursAcad .cv-section-title {
   margin-top: 4px !important;
 }
 
-#section1 i,
-#section3 i,
-#section5 i,
-#section6 i {
+.cv-section-title i {
   color: var(--purple-600);
   font-size: 1rem;
 }
@@ -882,6 +890,40 @@ main.cv-sheet {
   border: 1px solid var(--purple-200);
 }
 
+/* Engagement Associatif & Leadership */
+.leadership-entry {
+  padding: 10px 12px;
+  border: 1px solid rgba(139, 92, 246, 0.18);
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #faf8ff 100%);
+}
+
+.leadership-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.leadership-role {
+  font-size: 0.91rem;
+  font-weight: 700;
+  color: var(--purple-950);
+}
+
+.leadership-bullets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 4px;
+}
+
+.leadership-bullets li {
+  margin-bottom: 0;
+}
+
 /* Liens rapides icônes (colonne gauche, écran & PDF cliquable) */
 #contact-us {
   display: flex;
@@ -918,11 +960,6 @@ main.cv-sheet {
   transform: translateY(-2px);
 }
 
-.conteneur {
-  text-align: center;
-  margin-top: 10px;
-}
-
 .propos {
   display: inline-flex;
   align-items: center;
@@ -945,8 +982,8 @@ main.cv-sheet {
   box-shadow: 0 10px 22px rgba(109, 40, 217, 0.34);
 }
 
-/* ==================== RESPONSIVE MOBILE & TABLETTE ==================== */
-@media (max-width: 767.98px) {
+/* ==================== RESPONSIVE MOBILE & TABLETTE (ÉCRAN UNIQUEMENT) ==================== */
+@media screen and (max-width: 767.98px) {
   body {
     padding: 12px 8px 32px;
   }
@@ -971,7 +1008,8 @@ main.cv-sheet {
     padding: 22px 18px !important;
   }
 
-  .skills-matrix {
+  .skills-matrix,
+  .leadership-bullets {
     grid-template-columns: 1fr;
   }
 
@@ -984,7 +1022,7 @@ main.cv-sheet {
 /* ==================== CALIBRAGE IMPRESSION A4 1-PAGE (CAMPUS FRANCE / ATS) ==================== */
 @page {
   size: A4 portrait;
-  margin: 6mm;
+  margin: 4.5mm;
 }
 
 @media print {
@@ -994,7 +1032,8 @@ main.cv-sheet {
     background: #ffffff !important;
     padding: 0 !important;
     margin: 0 !important;
-    font-size: 11.5px !important;
+    font-size: 10.2px !important;
+    line-height: 1.34 !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
@@ -1004,27 +1043,21 @@ main.cv-sheet {
   }
 
   #contact-us {
-    margin-top: 8px !important;
-    padding-top: 7px !important;
-    gap: 7px !important;
+    margin-top: 6px !important;
+    padding-top: 6px !important;
+    gap: 6px !important;
   }
 
   #contact-us a {
-    width: 28px !important;
-    height: 28px !important;
-    font-size: 13px !important;
+    width: 25px !important;
+    height: 25px !important;
+    font-size: 11.5px !important;
     margin: 0 !important;
   }
 
-  .conteneur {
-    margin-top: 6px !important;
-    margin-bottom: 0 !important;
-    gap: 8px !important;
-  }
-
   .propos {
-    padding: 6px 14px !important;
-    font-size: 0.78rem !important;
+    padding: 5px 12px !important;
+    font-size: 0.72rem !important;
     box-shadow: none !important;
   }
 
@@ -1044,75 +1077,202 @@ main.cv-sheet {
   }
 
   .col_gauche {
-    width: 33% !important;
-    flex: 0 0 33% !important;
-    max-width: 33% !important;
-    padding: 16px 14px !important;
+    width: 32% !important;
+    flex: 0 0 32% !important;
+    max-width: 32% !important;
+    padding: 10px 11px !important;
   }
 
   .col_droite {
-    width: 67% !important;
-    flex: 0 0 67% !important;
-    max-width: 67% !important;
-    padding: 16px 18px !important;
+    width: 68% !important;
+    flex: 0 0 68% !important;
+    max-width: 68% !important;
+    padding: 10px 14px !important;
+  }
+
+  #monphotodeprofil {
+    margin-bottom: 8px !important;
   }
 
   .rounded-circle {
-    width: 96px !important;
-    height: 96px !important;
+    width: 78px !important;
+    height: 78px !important;
   }
 
   .sidebar-section {
-    margin-top: 11px !important;
-    padding-top: 9px !important;
+    margin-top: 8px !important;
+    padding-top: 7px !important;
+  }
+
+  .sidebar-heading {
+    margin-bottom: 5px !important;
+    font-size: 0.75rem !important;
+  }
+
+  .sidebar-heading i {
+    width: 22px !important;
+    height: 22px !important;
+    font-size: 0.72rem !important;
+  }
+
+  .profile-summary,
+  .contact-item,
+  .soft-skills-list li {
+    font-size: 0.73rem !important;
+    line-height: 1.33 !important;
+  }
+
+  .contact-list {
+    gap: 6px !important;
+  }
+
+  .soft-skills-list {
+    gap: 4px !important;
+  }
+
+  .lang-item {
+    margin-bottom: 7px !important;
+  }
+
+  .interest-pill {
+    padding: 3px 8px !important;
+    font-size: 0.71rem !important;
   }
 
   .qr-portfolio-card {
-    padding: 7px !important;
-    gap: 8px !important;
+    padding: 5px !important;
+    gap: 7px !important;
     box-shadow: none !important;
     break-inside: avoid;
   }
 
   .qr-code-img {
-    width: 72px !important;
-    height: 72px !important;
+    width: 58px !important;
+    height: 58px !important;
+  }
+
+  .qr-portfolio-badge {
+    font-size: 0.58rem !important;
+    padding: 1px 6px !important;
   }
 
   .qr-portfolio-title {
-    font-size: 0.78rem !important;
+    font-size: 0.72rem !important;
   }
 
   .qr-portfolio-hint {
-    font-size: 0.68rem !important;
+    font-size: 0.63rem !important;
+    line-height: 1.28 !important;
+  }
+
+  .qr-portfolio-url {
+    font-size: 0.63rem !important;
   }
 
   .sidebar-github-btn {
-    margin-top: 7px !important;
-    padding: 6px 12px !important;
+    margin-top: 5px !important;
+    padding: 4px 10px !important;
+    font-size: 0.72rem !important;
+  }
+
+  .cv-header-banner {
+    padding-bottom: 6px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .cv-availability-badge {
+    font-size: 0.65rem !important;
+    padding: 2px 9px !important;
+    margin-bottom: 3px !important;
+  }
+
+  #nom {
+    font-size: 1.38rem !important;
+  }
+
+  .cv-role-title {
+    font-size: 0.85rem !important;
+    margin-top: 2px !important;
+  }
+
+  .cv-role-subtitle {
+    font-size: 0.72rem !important;
+  }
+
+  .cv-section-title {
+    background: #ede9fe !important;
+    margin-top: 6px !important;
+    margin-bottom: 4px !important;
+    padding: 3px 8px !important;
     font-size: 0.76rem !important;
   }
 
-  #section1,
-  #section3,
-  #section5,
-  #section6 {
-    background: #ede9fe !important;
-    margin-top: 10px !important;
-    margin-bottom: 7px !important;
-    padding: 5px 10px !important;
+  .edu-degree,
+  .project-title-link,
+  .leadership-role {
+    font-size: 0.79rem !important;
+  }
+
+  .edu-period,
+  .cert-badge {
+    font-size: 0.66rem !important;
+    padding: 1px 7px !important;
+  }
+
+  .edu-school,
+  .edu-details,
+  .skill-group-items,
+  .project-bullets,
+  .cert-main {
+    font-size: 0.71rem !important;
+    line-height: 1.28 !important;
+  }
+
+  .edu-details {
+    margin-top: 2px !important;
+  }
+
+  .skill-group-title {
+    font-size: 0.73rem !important;
+    margin-bottom: 2px !important;
+  }
+
+  .project-stack-tag {
+    font-size: 0.66rem !important;
+    margin: 1px 0 2px !important;
   }
 
   .project-entry,
   .skill-group-box,
-  .cert-entry {
-    padding: 6px 9px !important;
+  .cert-entry,
+  .leadership-entry {
+    padding: 3.5px 7px !important;
     break-inside: avoid;
+  }
+
+  .skills-matrix,
+  .leadership-bullets {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .leadership-top {
+    margin-bottom: 3px !important;
+  }
+
+  .leadership-bullets {
+    column-gap: 12px !important;
+    row-gap: 2px !important;
+  }
+
+  .cert-entry {
+    flex-direction: row !important;
+    align-items: center !important;
   }
 
   .projects-list,
   .edu-timeline,
-  .cert-list {
-    gap: 6px !important;
+  .cert-list,
+  .skills-matrix {
+    gap: 3.5px !important;
   }
 }
