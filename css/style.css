@@ -884,12 +884,6 @@ main.cv-sheet {
   flex-shrink: 0;
 }
 
-.cert-badge-progress {
-  background: var(--purple-100);
-  color: var(--purple-800);
-  border: 1px solid var(--purple-200);
-}
-
 /* Engagement Associatif & Leadership */
 .leadership-entry {
   padding: 10px 12px;
