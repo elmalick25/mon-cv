@@ -8,8 +8,7 @@ Bienvenue sur l'espace regroupant mon **Curriculum Vitae** et mon **Portfolio pr
 - **Domaines clés :** Développement Logiciel Full Stack, Cybersécurité (Analyse SOC, DevSecOps) & Intelligence Artificielle
 - **Certifications obtenues :**
   - **Développement Logiciel Java — Full Stack Spring Boot & Angular** — Programme FORCE-N (UN-CHK & Mastercard Foundation, formation intensive de 6 mois)
-  - **Analyste Junior en Cybersécurité** — Programme FORCE-N (UN-CHK & Mastercard Foundation, Nov. 2026)
-  - **Introduction to Cybersecurity** — Cisco Networking Academy (Nov. 2026)
+  - **Analyste Junior en Cybersécurité (Junior Cybersecurity Analyst Career Path)** — Cisco Networking Academy & Programme FORCE-N
   - **Claude 101** — Anthropic
 - **Engagement associatif :** Président de la Commission Sociale — Club Informatique de l'UIDT
 
@@ -29,7 +28,7 @@ Bienvenue sur l'espace regroupant mon **Curriculum Vitae** et mon **Portfolio pr
 ├── JS/
 │   └── cv.js                   # Export HD hors-écran (3x) & impression directe (?print=1)
 ├── images/                     # Photo de profil, QR Code vectoriel & favicon
-├── certificats/                # Archive des attestations officielles PDF (FORCE-N Java & Cyber, Cisco, Anthropic)
+├── certificats/                # Archive des attestations officielles PDF (FORCE-N Java & Cyber, Cisco Career Path, Anthropic)
 └── portfolio/                  # Dépôt du Portfolio complet (8 sections)
     ├── index.html              # Page principale du Portfolio
     ├── css/portfolio.css       # Design system Lavande / Indigo & Glassmorphism
