@@ -11,6 +11,7 @@ Bienvenue sur l'espace regroupant mon **Curriculum Vitae** et mon **Portfolio pr
   - **Analyste Junior en Cybersécurité (Junior Cybersecurity Analyst Career Path)** — Cisco Networking Academy & Programme FORCE-N
   - **Claude 101** — Anthropic
 - **Engagement associatif :** Président de la Commission Sociale — Club Informatique de l'UIDT
+- **LinkedIn :** [linkedin.com/in/el-hadji-malick-sy-855a09397](https://www.linkedin.com/in/el-hadji-malick-sy-855a09397/)
 
 ## 🛠️ Technologies & Compétences
 - **Backend & Génie Logiciel :** Java, Spring Boot, Spring Security, JPA / Hibernate, Python, Django REST Framework (DRF), Langage C, WebSocket
