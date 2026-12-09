@@ -27,7 +27,7 @@
     crossorigin="anonymous">
 
   <!-- Feuille de style personnelle -->
-  <link rel="stylesheet" href="css/style.css?v=20261202">
+  <link rel="stylesheet" href="css/style.css?v=20261209">
 </head>
 
 <body>
@@ -48,6 +48,13 @@
           <i class="bi bi-chevron-down cv-chevron"></i>
         </button>
         <div id="download-menu" class="cv-download-menu" role="menu" aria-labelledby="btn-download-menu" hidden>
+          <button type="button" class="cv-download-option" role="menuitem" data-export="pdf">
+            <span class="cv-option-icon"><i class="bi bi-filetype-pdf"></i></span>
+            <span class="cv-option-text">
+              <strong>PDF (Téléchargement direct)</strong>
+              <small>Fichier .pdf A4 prêt à envoyer</small>
+            </span>
+          </button>
           <button type="button" class="cv-download-option" role="menuitem" data-export="png">
             <span class="cv-option-icon"><i class="bi bi-filetype-png"></i></span>
             <span class="cv-option-text">
@@ -64,10 +71,10 @@
           </button>
           <div class="cv-download-divider" role="separator"></div>
           <button type="button" id="btn-print-cv" class="cv-download-option" role="menuitem">
-            <span class="cv-option-icon"><i class="bi bi-filetype-pdf"></i></span>
+            <span class="cv-option-icon"><i class="bi bi-printer-fill"></i></span>
             <span class="cv-option-text">
-              <strong>Exporter en PDF / Imprimer</strong>
-              <small>Mise en page A4 vectorielle</small>
+              <strong>Imprimer / Aperçu A4</strong>
+              <small>Mise en page vectorielle via le navigateur</small>
             </span>
           </button>
         </div>
@@ -76,11 +83,12 @@
     </div>
   </header>
 
-  <main class="container cv-sheet border">
-    <div class="row g-0">
+  <div id="cv-sheet-viewport" class="cv-sheet-viewport">
+    <main class="cv-sheet border">
+      <div class="row g-0">
 
-      <!-- ==================== DEBUT COLONNE GAUCHE ==================== -->
-      <aside id="partie_gauche" class="col-md-4 col-12 col_gauche g-0">
+        <!-- ==================== DEBUT COLONNE GAUCHE ==================== -->
+        <aside id="partie_gauche" class="col_gauche">
 
         <!-- Photo de profil -->
         <div id="monphotodeprofil" class="text-center">
@@ -276,7 +284,7 @@
 
 
       <!-- ==================== DEBUT COLONNE DROITE ==================== -->
-      <section id="partie_droite" class="col-md-8 col-12 col_droite g-0">
+      <section id="partie_droite" class="col_droite">
         <div id="PrenomEtNoms">
           <div class="cv-header-banner">
             <span class="cv-availability-badge">
@@ -563,11 +571,13 @@
       </section>
       <!-- ==================== FIN COLONNE DROITE ==================== -->
 
-    </div>
-  </main>
+      </div>
+    </main>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js" crossorigin="anonymous"></script>
-  <script src="JS/cv.js?v=20261122"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js" crossorigin="anonymous"></script>
+  <script src="JS/cv.js?v=20261209"></script>
 </body>
 
 </html>
